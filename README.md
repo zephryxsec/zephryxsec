@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Penetration Tester • Security Researcher • Threat Hunter</strong><br />
+  <strong>Ethical Hacker &amp; Penetration Tester</strong><br />
   <sub>I break into things for a living, and write up exactly how — dead ends included.</sub>
 </p>
 
