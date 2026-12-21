@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0b0f0c">
+  <meta name="description" content="Interactive red team lessons that show the blue team logs each action creates.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>zephryx labs: red/blue</title>
+</head>
+<body>
+  <header>
+    <h1>zephryx<span class="dim">://labs</span></h1>
+    <p id="lesson-title" class="dim"></p>
+  </header>
+  <main>
+    <section class="terminal-col" aria-label="Simulated terminal">
+      <div id="screen" class="screen" role="log" aria-live="polite" tabindex="0"></div>
+      <form id="prompt-form" autocomplete="off">
+        <label for="cmd" id="prompt-label"></label>
+        <input id="cmd" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="Command">
+      </form>
+    </section>
+    <aside aria-label="Lesson progress">
+      <h2>Progress</h2>
+      <ol id="steps"></ol>
+      <h2>Objective</h2>
+      <p id="objective"></p>
+      <div class="row">
+        <button id="btn-hint" type="button">Hint</button>
+        <button id="btn-reset" type="button" class="ghost">Reset</button>
+      </div>
+      <section id="blue" hidden>
+        <h2 class="blue-h">Blue team view</h2>
+        <p id="blue-summary"></p>
+        <div id="blue-logs"></div>
+        <h3>Detection</h3>
+        <pre id="blue-detect"></pre>
+        <h3>Remediation</h3>
+        <p id="blue-fix"></p>
+      </section>
+    </aside>
+  </main>
+  <footer class="dim">All output is simulated. Log lines show real formats but are illustrative, not captured from a live run. Only practise on systems you own or are authorised to test.</footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
