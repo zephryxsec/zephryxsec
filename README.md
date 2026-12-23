@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Ethical Hacker &amp; Penetration Tester</strong><br />
-  <sub>I break into things for a living, and write up exactly how — dead ends included.</sub>
+  <strong>SOC Analyst by job, pentester by passion</strong><br />
+  <sub>Breaking into things is what I do outside the job, and I write up exactly how — dead ends included.</sub>
 </p>
 
 <p align="center">
@@ -37,13 +37,11 @@ zephryx@github:~$ whoami
 
 Zephryx
 
-Penetration tester and security researcher.
-Scoped, authorised engagements — initial access,
-Active Directory attack paths, and the report
-that makes it worth paying for.
+I work as a SOC analyst. Penetration testing is my
+passion, and it's what I like to do outside the job:
+labs, CTF boxes, Active Directory attack paths.
 
-Day job is threat hunting on a SOC, which is
-where I learned what actually gets noticed.
+The SOC is where I learned what actually gets noticed.
 Every way in I find, I go back and work out
 what would have caught it.
 ```
@@ -62,7 +60,7 @@ person who tries the same door.
 
 ## `> operational_focus`
 
-- Penetration testing — initial access through to objective, fully scoped and authorised
+- Penetration testing — initial access through to objective, in labs and authorised programs
 - Active Directory attack paths — Kerberos abuse, ACL abuse, delegation, ADCS
 - Adversary emulation mapped to MITRE ATT&CK
 - Web / API exploitation — authz flaws, SSRF, deserialisation
@@ -90,7 +88,7 @@ Detection Engineering
 - Writeups and Active Directory attack-path breakdowns for zephryx.in
 - Sigma / KQL detection rules for the techniques I use offensively
 - Security automation and recon tooling
-- Cheatsheets and practical methodologies from real engagements
+- Cheatsheets and practical methodologies from lab work
 - Open-source offensive security tools
 
 ---
@@ -110,15 +108,15 @@ Detection Engineering
 ## `> rules_of_engagement`
 
 ```text
-01. No written authorisation, no engagement. No exceptions.
+01. No written authorisation, no testing. No exceptions.
 
 02. Stay inside scope, full stop.
 
 03. Prove a finding is real without causing the damage it's capable of.
 
-04. Anything accessed during an engagement gets reported, minimised, and deleted after.
+04. Anything accessed during a test gets reported, minimised, and deleted after.
 
-05. The report is what the client is paying for — the shell is just proof.
+05. The report is the point — the shell is just proof.
 
 06. If I find a way in, I go back and write the detection for it.
 
