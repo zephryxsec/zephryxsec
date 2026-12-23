@@ -24,7 +24,7 @@
     <img src="https://img.shields.io/badge/X/Twitter-8B0000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
   <a href="mailto:contact@zephryx.in">
-    <img src="https://img.shields.io/badge/Email-8B0000?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-8B0000?style=for-the-badge" />
   </a>
 </p>
 
