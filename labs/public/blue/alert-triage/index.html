@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alert triage | labs.zephryx.in</title>
+<meta name="description" content="Triage six SOC alerts from their log evidence.">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/vendor/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/js/triage-lab.js"></script>
+</head>
+<body>
+<header class="top lab">
+<a class="brand" href="/">&larr; zephryx<span class="red">@</span>labs<span class="mute">:~$</span></a>
+<p class="mute">blue_team / L1 / <b>alert-triage</b></p>
+<p><span class="amber" id="status"></span> <span class="mute" id="substatus"></span></p>
+</header>
+<noscript><p class="pad">This lab runs entirely in your browser and needs JavaScript.</p></noscript>
+<main class="lab-grid">
+<aside>
+<h1 class="kicker mute">// objective</h1>
+<p>Work the queue. For each alert, pick the <b>one log line</b> that decides it, then give a verdict.</p>
+<h2 class="kicker mute">// queue</h2>
+<ol class="queue" id="queue"></ol>
+<button class="btn small" id="reset" type="button">reset lab</button>
+</aside>
+<div class="stage" id="stage"></div>
+<aside class="right">
+<h2 class="kicker blue">// verdicts</h2>
+<dl>
+<dt>True positive</dt><dd>The rule is right and the activity is malicious. Escalate.</dd>
+<dt>Benign true positive</dt><dd>The rule is right about what happened, but the activity is authorised. Close, and consider a narrow exception.</dd>
+<dt>False positive</dt><dd>What the rule claims did not happen. Close, and fix the rule logic.</dd>
+</dl>
+</aside>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>labs.zephryx.in</title>
+<meta name="description" content="Free browser-based red team and blue team labs that explain every wrong move.">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/vendor/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/js/home.js"></script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/">zephryx<span class="red">@</span>labs<span class="mute">:~$</span><span class="red">_</span></a>
+<nav><a href="#tracks">tracks</a><a href="#threat">threat-of-the-month</a><a href="#rules">rules</a><a class="blue" href="https://academy.zephryx.in">&larr; academy.zephryx.in</a></nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<p class="kicker red">// offensive + defensive labs</p>
+<h1>Break it.<br>Then detect it.</h1>
+<p class="lead">Browser-based labs for red and blue team, L1 to L3. Every wrong move gets an explanation: what you did, why it failed, what to try next.</p>
+<div class="actions"><a class="btn primary" href="/red/sqli-login-bypass/">$ start first lab</a><a class="btn" href="#tracks">browse tracks</a></div>
+</div>
+<div class="term" aria-label="Example of lab feedback">
+<div class="bar"><i></i><i></i><i></i> sqli-login-bypass &mdash; simulated target</div>
+<div class="out">
+<div><span class="mute">$</span> login --user admin --pass "' OR 1=1"</div>
+<div class="red">500 unrecognized token: "'"</div>
+<div class="why">why: your quote closed the string early, but the application's own closing quote is still there with no partner.</div>
+</div>
+</div>
+</section>
+<h2 class="ls" id="tracks">$ ls tracks/</h2>
+<div class="cards">
+<section class="card">
+<div class="row"><h2 class="red">red_team/</h2><span class="tag">web pentest</span></div>
+<p>Manual exploitation in simulated targets. No scanners.</p>
+<ul class="levels">
+<li><a href="/red/sqli-login-bypass/"><span><b>L1</b> SQLi login bypass</span><span class="tag amber" data-lab="sqli-login-bypass">start</span></a></li>
+<li><span><b>L2</b> Auth, API, SSRF</span><span class="tag">planned</span></li>
+<li><span><b>L3</b> AD attack paths</span><span class="tag">planned</span></li>
+</ul>
+</section>
+<section class="card">
+<div class="row"><h2 class="blue">blue_team/</h2><span class="tag">SOC</span></div>
+<p>Realistic log artifacts. Triage, investigate, write the detection.</p>
+<ul class="levels">
+<li><a href="/blue/alert-triage/"><span><b>L1</b> Alert triage</span><span class="tag amber" data-lab="alert-triage">start</span></a></li>
+<li><span><b>L2</b> Investigation, correlation</span><span class="tag">planned</span></li>
+<li><span><b>L3</b> Hunting, detection rules</span><span class="tag">planned</span></li>
+</ul>
+</section>
+</div>
+<section class="threat" id="threat">
+<p class="kicker amber">// threat-of-the-month</p>
+<h2>No scenario published yet</h2>
+<p>Each one will be picked from CISA KEV, reviewed by hand, then rebuilt as a sanitized scenario: same attack chain, same log trail, no live payload.</p>
+</section>
+</main>
+<footer id="rules">
+<p>All targets are simulated and run in your browser. No real malware. Only test systems you own or are authorised to test.</p>
+<nav><a href="https://zephryx.in">zephryx.in</a><a href="https://academy.zephryx.in">academy</a><a href="https://writeups.zephryx.in">writeups</a></nav>
+</footer>
+</div>
+</body>
+</html>
