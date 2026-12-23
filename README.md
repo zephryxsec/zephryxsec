@@ -9,22 +9,22 @@
 
 <p align="center">
   <a href="https://zephryx.in">
-    <img src="https://img.shields.io/badge/Website-8B0000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Website-8B0000?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://www.youtube.com/@zephryxacademy">
-    <img src="https://img.shields.io/badge/YouTube-8B0000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/YouTube-8B0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/zephryx.sec/">
-    <img src="https://img.shields.io/badge/insta-8B0000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/insta-8B0000?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/zephryx.academy/">
-    <img src="https://img.shields.io/badge/Insta_Academy-8B0000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Insta_Academy-8B0000?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://x.com/zephryxsec">
-    <img src="https://img.shields.io/badge/X/Twitter-8B0000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/X/Twitter-8B0000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
   <a href="mailto:contact@zephryx.in">
-    <img src="https://img.shields.io/badge/Email-8B0000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Email-8B0000?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
