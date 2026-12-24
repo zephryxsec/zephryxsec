@@ -125,29 +125,12 @@ Detection Engineering
 
 ---
 
-## `> learning_roadmap`
+## `> latest_writeups`
 
-```text
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
-Linux
-  |
-Networking
-  |
-Python
-  |
-Web Security
-  |
-Active Directory
-  |
-Adversary Emulation
-  |
-Threat Hunting & Detection Engineering
-  |
-Penetration Testing (current)
-  |
-Teach What You Learn
-
-```
+<sub>Auto-updated daily from <a href="https://writeups.zephryx.in">writeups.zephryx.in</a> — no manual editing.</sub>
 
 ---
 
