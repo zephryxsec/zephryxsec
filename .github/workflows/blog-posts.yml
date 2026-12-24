@@ -23,6 +23,7 @@ jobs:
         with:
           feed_list: "https://writeups.zephryx.in/feed.xml"
           max_post_count: 5
-          template: "- [$title]($url) — <sub>$date</sub>$newline"
+          template: "- [$title]($url) <sub>· $date</sub>$newline"
           date_format: "dd mmm yyyy"
-          commit_message: "Update README with latest writeups"
+          tag_post_pre_newline: true
+          commit_message: "Update README with latest research"

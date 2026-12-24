@@ -125,16 +125,12 @@ Detection Engineering
 
 ---
 
-## `> latest_writeups`
+## `> latest_research`
 
-<!-- BLOG-POST-LIST:START -->- [ZPX-D018 — DNS Query or Resolution of the SideCopy ReverseRAT C2 Domain](https://writeups.zephryx.in/detections/sidecopy-reverserat-c2-domain-dns/) — <sub>10 Dec 2026</sub>
-- [ZPX-D019 — Network Flows To the SideCopy ReverseRAT C2 Address or Its Exfiltration Port](https://writeups.zephryx.in/detections/sidecopy-reverserat-c2-flow/) — <sub>10 Dec 2026</sub>
-- [Hunting SideCopy ReverseRAT in Network Telemetry: Flows, DNS, and What Was Not There](https://writeups.zephryx.in/writeups/sidecopy-reverserat-network-hunt/) — <sub>10 Dec 2026</sub>
-- [ZPX-D012 — AS-REP Roasting - TGT Requested Without Pre-Authentication](https://writeups.zephryx.in/detections/asrep-roasting-no-preauth/) — <sub>21 Aug 2026</sub>
-- [ZPX-D016 — Directory Replication Requested From a Non-DC Source &lpar;DCSync&rpar;](https://writeups.zephryx.in/detections/dcsync-non-dc-replication/) — <sub>21 Aug 2026</sub>
+<!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 
-<sub>Auto-updated daily from <a href="https://writeups.zephryx.in">writeups.zephryx.in</a> — no manual editing.</sub>
+<sub>Writeups and Sigma detections, auto-updated daily from <a href="https://writeups.zephryx.in">writeups.zephryx.in</a> — no manual editing.</sub>
 
 ---
 
